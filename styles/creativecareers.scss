@@ -908,6 +908,11 @@ $tool-career-inactive: #f8fbe6;
     height: auto;
     display: block;
   }
+  &__panel-illustration02 {
+    width: 20vw;
+    height: auto;
+    display: block;
+  }
 
   &__metaphor-tag {
     display: inline-block;
@@ -1051,28 +1056,25 @@ $tool-career-inactive: #f8fbe6;
 
   &__shape {
     display: inline-block;
-    background: #fff;
-    border: 1.5px solid rgba(0, 0, 0, 0.3);
+    background: $tool-career-accent;
+    border: solid 2px $black;
 
     &--circle {
-      width: 60px;
-      height: 60px;
+      width: 80px;
+      height: 80px;
       border-radius: 50%;
-      border: 2px solid $black;
     }
 
     &--semi {
-      width: 78px;
-      height: 33px;
+      width: 120px;
+      height: 40px;
       border-radius: 2px;
-      border: 2px solid $black;
     }
 
     &--pill {
-      width: 80px;
+      width: 180px;
       height: 40px;
       border-radius: 40px 40px 0 0;
-      border: 2px solid $black;
     }
   }
 
@@ -1142,6 +1144,9 @@ $tool-career-inactive: #f8fbe6;
         flex: 1;
         min-width: 0;
       }
+    }
+    &__panel-img-wrapper {
+      display: flex;
     }
   }
 }

@@ -923,6 +923,11 @@ body {
   height: auto;
   display: block;
 }
+.tools__panel-illustration02 {
+  width: 20vw;
+  height: auto;
+  display: block;
+}
 .tools__metaphor-tag {
   display: inline-block;
   font-size: 0.6875rem;
@@ -1049,26 +1054,23 @@ body {
 }
 .tools__shape {
   display: inline-block;
-  background: #fff;
-  border: 1.5px solid rgba(0, 0, 0, 0.3);
+  background: #c1d42f;
+  border: solid 2px #0c0c0c;
 }
 .tools__shape--circle {
-  width: 60px;
-  height: 60px;
+  width: 80px;
+  height: 80px;
   border-radius: 50%;
-  border: 2px solid #0c0c0c;
 }
 .tools__shape--semi {
-  width: 78px;
-  height: 33px;
+  width: 120px;
+  height: 40px;
   border-radius: 2px;
-  border: 2px solid #0c0c0c;
 }
 .tools__shape--pill {
-  width: 80px;
+  width: 180px;
   height: 40px;
   border-radius: 40px 40px 0 0;
-  border: 2px solid #0c0c0c;
 }
 .tools__shape-label {
   font-size: 0.75rem;
@@ -1123,6 +1125,9 @@ body {
   .tools__panel-screens .tools__panel-screen {
     flex: 1;
     min-width: 0;
+  }
+  .tools__panel-img-wrapper {
+    display: flex;
   }
 }
 
